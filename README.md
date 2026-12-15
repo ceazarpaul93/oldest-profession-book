@@ -32,3 +32,6 @@ Plumbers fix pipes in unpredictable houses. Caregivers lift real bodies. Doctors
 
 Sources: Danaher, Sex Work, Technological Unemployment and the Basic Income Guarantee; Lahav-Raz (2025), "Sex is Not Just Fucking; Sex is a Feeling," Sexuality Research and Social Policy; sex-worker interview studies 2024–2026; Sumerian records ca. 2400 BCE.
 Free to share. Attribution appreciated.
+
+## Contact
+Questions about this book or the Laws: ceazarpaul93@gmail.com
